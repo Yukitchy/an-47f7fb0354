@@ -90,6 +90,17 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 .foot{font-size:12px;color:var(--sub)}
 .links{display:flex;flex-wrap:wrap;gap:8px}
 .links a{font-size:13px;font-weight:700;text-decoration:none;padding:8px 12px;border-radius:8px;background:var(--blue-soft);color:var(--blue)}
+
+.chip .face{width:26px;height:26px;border-radius:50%;object-fit:cover;vertical-align:middle}
+.hosts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:700px){.hosts{grid-template-columns:1fr}}
+.host{display:flex;gap:14px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow);align-items:flex-start}
+.host img{width:84px;height:84px;border-radius:50%;object-fit:cover;flex:none}
+.host h3{margin:0 0 4px;font-size:17px}
+.host .role{font-size:12px;font-weight:700;color:var(--red-ink);letter-spacing:.04em}
+.host p{margin:4px 0 0;font-size:13.5px;color:var(--sub);line-height:1.7}
+.tphoto{margin:10px 0 6px}
+.tphoto img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:11px;border:1px solid var(--line)}
 </style>
 
 <div class="wrap">
@@ -99,13 +110,35 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
     <div class="lamp"><i class="dot"></i><b>ON AIR</b><span>14:00</span></div>
     <h1>アキバなう <em>#36</em> ネタ帳</h1>
     <div class="who">
-      <span class="chip"><span class="ini">サ</span>Mr.秋葉原ササキチ</span>
-      <span class="chip"><span class="ini">ユ</span>アニメ先生ユウキ</span>
+      <span class="chip"><img class="face" src="img/face_sasakichi.jpg" alt="ササキチ">Mr.秋葉原ササキチ</span>
+      <span class="chip"><img class="face" src="img/face_yuuki.jpg" alt="ユウキ">アニメ先生ユウキ</span>
     </div>
     <div class="meta">2026-12-02（水）14:00〜・対象期間 2026/11/4→12/1<br>前回収録 #34/#35（11/4収録・11/4&amp;11/14配信）・配信最新 #35（11/14配信）→ 今回は#36</div>
     <p class="lead">「こういうことが話せるんじゃない？」の入り口だけ。台本ではありません。</p>
   </div>
 </header>
+<section class="sec">
+  <div class="sec-h"><span class="kicker">CAST</span><h2>出演者</h2></div>
+  <div class="hosts">
+    <div class="host">
+      <img src="img/face_sasakichi.jpg" alt="ササキチ">
+      <div>
+        <span class="role">MC</span>
+        <h3>Mr.秋葉原 ササキチ</h3>
+        <p>「Mr.秋葉原」の異名を持つ、秋葉原の生き字引。FM番組「アキバトゥザワールド」のパーソナリティを務め、「佐々木クエス」「おたくザワールド」などのコーナーを担当している。アキバなうではユウキとコンビでMCを務める。</p>
+      </div>
+    </div>
+    <div class="host">
+      <img src="img/face_yuuki.jpg" alt="ユウキ">
+      <div>
+        <span class="role">MC</span>
+        <h3>アニメ先生 ユウキ</h3>
+        <p>アニメ専門ツアーガイド「Anime Sensei」として、秋葉原を中心に海外ゲストを案内する現役ガイド。italkiでは日本語・英語の教師としても活動している。アキバなうではササキチとコンビでMCを務める。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 
 <section class="sec">
   <div class="sec-h"><span class="kicker">ANSWER CHECK</span><h2>前回の"予告"の答え合わせ</h2>
@@ -135,11 +168,12 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 
 <section class="sec">
   <div class="sec-h"><span class="kicker">TOUR LOG</span><h2>直近1ヶ月のツアー実話（11/4〜12/1・6組）</h2>
-    <p>今回は写真アルバムの手元リンクが揃っておらず、文字での実話のみ（出典はカレンダー予約記録・Gmail）。Mary・Luisの2組は12/2収録の前日・当日に実施したばかりの最新回。</p></div>
+    <p>各回の写真は当日のツアーアルバムの選抜から掲載（出典はカレンダー予約記録・Gmail・各アルバム）。Mary・Luisの2組は12/2収録の前日・当日に実施したばかりの最新回。</p></div>
   <div class="seeds">
     <article class="seed">
       <div class="tags"><span class="when">11/30</span><span class="tag">Mary Reichert（1名・自社直予約）</span></div>
       <p class="catch">タイムゾーンの質問から始まった回</p>
+      <figure class="tphoto"><img src="img/tour_mary.jpg" alt="11/30 Mary Reichertさんのツアー写真"></figure>
       <ul>
         <li>予約前に「日本時間10時のツアーに出たいが、太平洋時間のどの枠を選べばいいか分からない」というメールが来て、ユウキが説明。<b>その流れで予約ページの時刻表示を「常に日本時間固定」に設定変更</b>するきっかけになった回。ツアー自体は11:00〜15:00、VIE DE FRANCE秋葉原集合。</li>
         <li>当初11/29→11/30にリスケ済み。</li>
@@ -148,6 +182,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
     <article class="seed">
       <div class="tags"><span class="when">12/1</span><span class="tag">Luis Gonzalez（1名・自社直予約）</span></div>
       <p class="catch">「1,500本以上見た地元民が案内する」の一人ツアー</p>
+      <figure class="tphoto"><img src="img/tour_luis.jpg" alt="12/1 Luis Gonzalezさんのツアー写真"></figure>
       <ul>
         <li>14:00〜18:00、VIE DE FRANCE秋葉原集合。予約ページの定型文どおり<b>「好きな作品を教えてくれればそれに合わせて組む」方式</b>で実施。直前に10:00〜14:00枠で一度予約が入ってキャンセルされ、14:00〜18:00で確定し直した経緯あり。</li>
         <li>この日は11:00〜14:00にCemさんとの新宿ランチ＋グローブ受け渡しを済ませてから直行する、移動込みの1日だった。</li>
@@ -156,6 +191,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
     <article class="seed">
       <div class="tags"><span class="when">11/17</span><span class="tag">Valeskaさん＋弟Stefanoさん＋母Carolinaさん（3名・アルゼンチン）</span></div>
       <p class="catch">有料予約ではなく「コラボ動画と交換」で実現した回</p>
+      <figure class="tphoto"><img src="img/tour_valeska.jpg" alt="11/17 Valeskaさん一家のツアー写真"></figure>
       <ul>
         <li>本人のYouTube/Instagram/TikTok実績と交換に無償で案内した案件。紹介者は過去にも同じ紹介で来たことがある矢作進くん。好きな作品はドラゴンボールZ・鬼滅の刃・SPY×FAMILY・呪術廻戦ほか大量、<b>お母さんはマジンガーZ・ロボテック世代</b>。</li>
         <li>集合はVIE DE FRANCE秋葉原、所要は約3時間。日本でサバイバルする基礎日本語のリクエストも受けている。</li>
@@ -164,6 +200,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
     <article class="seed">
       <div class="tags"><span class="when">11/13</span><span class="tag">Margaretさんの甥っ子（1名・経由）</span></div>
       <p class="catch">品川でピックアップして秋葉原を回り、新幹線で送り出したサプライズ誕生日ツアー</p>
+      <figure class="tphoto"><img src="img/tour_philip.jpg" alt="11/13 Margaretさんの甥っ子さんのツアー写真"></figure>
       <ul>
         <li>30代の甥っ子さん1名を品川Nタワーでピックアップ→秋葉原を半日案内→スーツケースは駅ロッカーに預けたまま→14:00東京駅で岡山行きの新幹線を見送り。軸はOne Piece・サカモトデイズ・ポケモン・フリーレン。</li>
       </ul>
@@ -171,6 +208,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
     <article class="seed">
       <div class="tags"><span class="when">11/24</span><span class="tag">Jennifer Westさん一家（cal.com直予約）</span></div>
       <p class="catch">9歳の娘が買い物係、お父さんがゲーセン係で分担した家族</p>
+      <figure class="tphoto"><img src="img/tour_jennifer.jpg" alt="11/24 Jennifer Westさん一家のツアー写真"></figure>
       <ul>
         <li>4時間の東京ツアー。好きな作品はジブリ・ポケモン・ニノ国・サンリオ、娘さんは猫とカワイイ好き・読書家・工作好き、<b>お母さんはカスタムキーボード作りに興味</b>。予約メモは「My daughter will be the shopper」。</li>
       </ul>
@@ -183,7 +221,8 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
       </ul>
     </article>
   </div>
-  <p class="src">⚠️ 今回の制約：上記6組はすべてカレンダー予約記録・Gmailからの裏取りで、Google Photosのアルバムリンクが手元で確認できなかったため写真なしの文字情報のみ。当日どうだったかの細部（現場のリアクション等）は本人談ベースで埋まる想定。</p>
+  <p class="src">⚠️ 今回の制約：上記6組はすべてカレンダー予約記録・Gmailからの裏取りで、写真は各ツアーアルバムの選抜から掲載。当日どうだったかの細部（現場のリアクション等）は本人談ベースで埋まる想定。</p>
+      <figure class="tphoto"><img src="img/tour_victor.jpg" alt="11/25 Victor Gonzalezさんカップルのツアー写真"></figure>
 </section>
 
 <section class="sec">
