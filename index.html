@@ -133,7 +133,26 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 .envcard img{width:100%;display:block}
 .envcard .b{padding:10px 13px}.envcard .t{font-weight:800;font-size:14.5px}.envcard .d{font-size:12px;color:#5a6a7a;margin-top:2px}
 @media(max-width:700px){.envlinks{grid-template-columns:1fr}}
-.karte .seeds{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;-webkit-overflow-scrolling:touch}.karte .seed{flex:0 0 330px;max-width:86vw;scroll-snap-align:start}.rev .seeds{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;-webkit-overflow-scrolling:touch}.rev .seed{flex:0 0 350px;max-width:88vw;scroll-snap-align:start}.origbtn{margin-top:10px;background:#fff;border:1.5px solid #1d3557;color:#1d3557;border-radius:999px;padding:6px 14px;font-size:12.5px;font-weight:700;cursor:pointer}.orig{margin-top:10px;border-top:1px dashed #c9ced6;padding-top:10px;color:#444}.orig p{font-size:13.5px}.news .seeds{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;-webkit-overflow-scrolling:touch}.news .seed{flex:0 0 340px;max-width:88vw;scroll-snap-align:start}.nphoto{margin:0 0 10px}.nphoto img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;display:block}.oneline{white-space:nowrap;font-size:clamp(19px,5.9vw,34px);letter-spacing:-.02em}.karte .when{color:#fff}.rev .rvbody{max-height:9.5em;overflow:hidden;position:relative}.rev .rvbody.open{max-height:none}.rev .rvbody:not(.open).clip::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2.2em;background:linear-gradient(transparent,var(--paper))}.rvmore{margin-top:8px;background:none;border:0;padding:0;color:#1d3557;font-size:12.5px;font-weight:700;text-decoration:underline;cursor:pointer}</style>
+.karte .seeds{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;-webkit-overflow-scrolling:touch}.karte .seed{flex:0 0 330px;max-width:86vw;scroll-snap-align:start}.rev .seeds{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;-webkit-overflow-scrolling:touch}.rev .seed{flex:0 0 350px;max-width:88vw;scroll-snap-align:start}.origbtn{margin-top:10px;background:#fff;border:1.5px solid #1d3557;color:#1d3557;border-radius:999px;padding:6px 14px;font-size:12.5px;font-weight:700;cursor:pointer}.orig{margin-top:10px;border-top:1px dashed #c9ced6;padding-top:10px;color:#444}.orig p{font-size:13.5px}.news .seeds{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;-webkit-overflow-scrolling:touch}.news .seed{flex:0 0 340px;max-width:88vw;scroll-snap-align:start}.nphoto{margin:0 0 10px}.nphoto img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;display:block}.oneline{white-space:nowrap;font-size:clamp(19px,5.9vw,34px);letter-spacing:-.02em}.karte .when{color:#fff}.rev .rvbody{max-height:9.5em;overflow:hidden;position:relative}.rev .rvbody.open{max-height:none}.rev .rvbody:not(.open).clip::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2.2em;background:linear-gradient(transparent,var(--paper))}.rvmore{margin-top:8px;background:none;border:0;padding:0;color:#1d3557;font-size:12.5px;font-weight:700;text-decoration:underline;cursor:pointer}/* TOUR LOG カルーセル操作UI（見比べボード案1・carousel.js共通） */
+.karte .czcount{margin-left:auto;font:700 14px/1 "JetBrains Mono",ui-monospace,Menlo,monospace;letter-spacing:.06em;color:#5A5E6B}.karte .czcount b{color:#15161C;font-size:22px}
+.karte .czwrap{position:relative}
+.karte .cz-track{position:relative;overscroll-behavior-x:contain;scrollbar-width:none;outline:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 110px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 110px),transparent)}
+.karte .cz-track::-webkit-scrollbar{display:none}
+.karte:not(.at-start) .cz-track{-webkit-mask-image:linear-gradient(90deg,transparent,#000 70px,#000 calc(100% - 110px),transparent);mask-image:linear-gradient(90deg,transparent,#000 70px,#000 calc(100% - 110px),transparent)}
+.karte.at-end .cz-track{-webkit-mask-image:none;mask-image:none}
+.karte.at-end:not(.at-start) .cz-track{-webkit-mask-image:linear-gradient(90deg,transparent,#000 70px);mask-image:linear-gradient(90deg,transparent,#000 70px)}
+.karte .cz-track:focus-visible{box-shadow:0 0 0 3px #1D6FE055;border-radius:12px}
+.karte .seed img{-webkit-user-drag:none}
+.karte.is-drag .cz-track{cursor:grabbing;user-select:none}.karte.is-drag .cz-card{pointer-events:none}
+@media (hover:hover) and (pointer:fine){.karte .cz-track{cursor:grab}}
+.karte .nav{position:absolute;top:168px;width:56px;height:56px;border-radius:50%;border:2px solid #14273c;background:#fff;color:#14273c;display:grid;place-items:center;box-shadow:0 6px 18px #14273c33;transition:opacity .2s,transform .15s;z-index:2;cursor:pointer;padding:0}
+.karte .nav:hover{transform:scale(1.08);background:#14273c;color:#fff}
+.karte .nav:disabled{opacity:0;pointer-events:none}
+.karte .prev{left:-22px}.karte .next{right:-22px}
+@media (max-width:1180px){.karte .prev{left:4px}.karte .next{right:4px}}
+@media (max-width:700px){.karte .cz-track,.karte:not(.at-start) .cz-track{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent)}.karte .seed{flex-basis:80vw}}
+@media (hover:none){.pc-only{display:none!important}}
+</style>
 
 <div class="wrap">
 
@@ -166,11 +185,11 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
     </div>
   <div class="skrow"><article class="skcard" id="sk1"><div class="skhd"><img src="img/sk/avatar.jpg" alt=""><div><b>Mr.秋葉原ササキチ</b><span>@mr.akibasasakichi ・ 11/23</span></div></div><img class="ph" src="img/sk/sk1.jpg" alt="" loading="lazy"><p>ファンレターと応援を受け取れる「OFUSE（オフセ）」を始めました！</p><div class="lk"><a href="https://www.instagram.com/p/DgF-vdWjAkt/" target="_blank" rel="noopener">Instagramで見る</a></div></article><article class="skcard" id="sk2"><div class="skhd"><img src="img/sk/avatar.jpg" alt=""><div><b>Mr.秋葉原ササキチ</b><span>@mr.akibasasakichi ・ 11/23</span></div></div><img class="ph" src="img/sk/sk2.jpg" alt="" loading="lazy"><p>12/13（日）21:00〜23:00 生放送！「AKIBA TO THE WORLD」次回ゲストはMYC Japan代表・峯岸宏行さん</p><div class="lk"><a href="https://www.instagram.com/p/DgFMgBljyXT/" target="_blank" rel="noopener">Instagramで見る</a></div></article><article class="skcard" id="sk3"><div class="skhd"><img src="img/sk/avatar.jpg" alt=""><div><b>Mr.秋葉原ササキチ</b><span>@mr.akibasasakichi ・ 11/24</span></div></div><img class="ph" src="img/sk/sk3.jpg" alt="" loading="lazy"><p>アキバログイン ありがとうございました！本日のゲストはバーチャルアマビエ 祷（いのり）さん</p><div class="lk"><a href="https://www.instagram.com/p/DgH6PYBDJ3o/" target="_blank" rel="noopener">Instagramで見る</a></div></article><article class="skcard" id="sk4"><div class="skhd"><img src="img/sk/avatar.jpg" alt=""><div><b>Mr.秋葉原ササキチ</b><span>@mr.akibasasakichi ・ 11/25</span></div></div><img class="ph" src="img/sk/sk4.jpg" alt="" loading="lazy"><p>シンガポールAFA、ブチ上げて来ます！（リール）</p><div class="lk"><a href="https://www.instagram.com/reel/DgL_K8OzN82/" target="_blank" rel="noopener">Instagramで見る</a></div></article><article class="skcard" id="sk5"><div class="skhd"><img src="img/sk/avatar.jpg" alt=""><div><b>Mr.秋葉原ササキチ</b><span>@mr.akibasasakichi ・ 11/26</span></div></div><img class="ph" src="img/sk/sk5.jpg" alt="" loading="lazy"><p>We’ve arrived in Singapore! AFA Singapore 2026</p><div class="lk"><a href="https://www.instagram.com/p/DgNdP91icA9/" target="_blank" rel="noopener">Instagramで見る</a></div></article><article class="skcard" id="sk6"><div class="skhd"><img src="img/sk/avatar.jpg" alt=""><div><b>Mr.秋葉原ササキチ</b><span>@mr.akibasasakichi ・ 11/27</span></div></div><img class="ph" src="img/sk/sk6.jpg" alt="" loading="lazy"><p>DAY 1 — THANK YOU! & GOOD NEWS FOR DAY 2!</p><div class="lk"><a href="https://www.instagram.com/p/DgPamH6E76S/" target="_blank" rel="noopener">Instagramで見る</a></div></article><article class="skcard" id="sk7"><div class="skhd"><img src="img/sk/avatar.jpg" alt=""><div><b>Mr.秋葉原ササキチ</b><span>@mr.akibasasakichi ・ 11/28</span></div></div><img class="ph" src="img/sk/sk7.jpg" alt="" loading="lazy"><p>DJ TIME!!! DJ Sasakichi on the decks at Anime Festival Asia Singapore</p><div class="lk"><a href="https://www.instagram.com/p/DgTI0viE0o0/" target="_blank" rel="noopener">Instagramで見る</a></div></article><article class="skcard" id="sk8"><div class="skhd"><img src="img/sk/avatar.jpg" alt=""><div><b>Mr.秋葉原ササキチ</b><span>@mr.akibasasakichi ・ 11/29</span></div></div><img class="ph" src="img/sk/sk8.jpg" alt="" loading="lazy"><p>AFASG26 — THANK YOU!!! To everyone who came to our stage</p><div class="lk"><a href="https://www.instagram.com/p/DgUrvYLiVg0/" target="_blank" rel="noopener">Instagramで見る</a></div></article><article class="skcard" id="sk9"><div class="skhd"><img src="img/sk/avatar.jpg" alt=""><div><b>Mr.秋葉原ササキチ</b><span>@mr.akibasasakichi ・ 11/30</span></div></div><img class="ph" src="img/sk/sk9.jpg" alt="" loading="lazy"><p>AFA Singapore 2026、無事に終演しました。11月27日〜29日の3日間、Suntec Singapore</p><div class="lk"><a href="https://www.instagram.com/p/DgZVyEtgKc3/" target="_blank" rel="noopener">Instagramで見る</a></div></article><article class="skcard" id="sk10"><div class="skhd"><img src="img/sk/avatar.jpg" alt=""><div><b>Mr.秋葉原ササキチ</b><span>@mr.akibasasakichi ・ 12/1</span></div></div><img class="ph" src="img/sk/sk10.jpg" alt="" loading="lazy"><p>【公開しました】即興ラジオドラマを10年ぶりに2B〈to be〜〉とやってみた！</p><div class="lk"><a href="https://www.instagram.com/p/DgagreSE6lA/" target="_blank" rel="noopener">Instagramで見る</a></div></article></div>
 </section>
-<section class="sec karte">
+<section class="sec karte cz" data-wheel="free">
   <div class="sec-h"><span class="kicker">TOUR LOG</span><h2>直近1ヶ月のツアー実話（11/4〜12/1・6組）</h2>
-    </div>
-  <div class="seeds">
-    <article class="seed">
+    <span class="czcount"><b data-cz-now>01</b> / <span data-cz-total></span></span></div>
+  <div class="czwrap"><div class="seeds cz-track" tabindex="0" aria-label="ツアー実話 横スクロール">
+    <article class="seed cz-card">
       <div class="tags"><span class="when">11/30</span><span class="tag">Mary Reichert（1名・自社直予約）</span></div>
       <p class="catch">タイムゾーンの質問から始まった回</p>
       <figure class="tphoto"><img src="img/tour_mary2.jpg" alt="11/30 Mary Reichertさんのツアー写真"></figure>
@@ -180,7 +199,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
         <li>当初11/29→11/30にリスケ済み。</li>
       </ul>
     </article>
-    <article class="seed">
+    <article class="seed cz-card">
       <div class="tags"><span class="when">12/1</span><span class="tag">Luis Gonzalez（1名・自社直予約）</span></div>
       <p class="catch">「1,500本以上見た地元民が案内する」の一人ツアー</p>
       <figure class="tphoto"><img src="img/tour_luis.jpg" alt="12/1 Luis Gonzalezさんのツアー写真"></figure>
@@ -190,7 +209,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
         <li>この日は11:00〜14:00にCemさんとの新宿ランチ＋グローブ受け渡しを済ませてから直行する、移動込みの1日だった。</li>
       </ul>
     </article>
-    <article class="seed">
+    <article class="seed cz-card">
       <div class="tags"><span class="when">11/17</span><span class="tag">Valeskaさん＋弟Stefanoさん＋母Carolinaさん（3名・アルゼンチン）</span></div>
       <p class="catch">有料予約ではなく「コラボ動画と交換」で実現した回</p>
       <figure class="tphoto"><img src="img/tour_valeska.jpg" alt="11/17 Valeskaさん一家のツアー写真"></figure>
@@ -200,7 +219,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
         <li>集合はVIE DE FRANCE秋葉原、所要は約3時間。日本でサバイバルする基礎日本語のリクエストも受けている。</li>
       </ul>
     </article>
-    <article class="seed">
+    <article class="seed cz-card">
       <div class="tags"><span class="when">11/13</span><span class="tag">Margaretさんの甥っ子（1名・経由）</span></div>
       <p class="catch">品川でピックアップして秋葉原を回り、新幹線で送り出したサプライズ誕生日ツアー</p>
       <figure class="tphoto"><img src="img/tour_philip.jpg" alt="11/13 Margaretさんの甥っ子さんのツアー写真"></figure>
@@ -209,7 +228,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
         <li>30代の甥っ子さん1名を品川Nタワーでピックアップ→秋葉原を半日案内→スーツケースは駅ロッカーに預けたまま→14:00東京駅で岡山行きの新幹線を見送り。軸はOne Piece・サカモトデイズ・ポケモン・フリーレン。</li>
       </ul>
     </article>
-    <article class="seed">
+    <article class="seed cz-card">
       <div class="tags"><span class="when">11/24</span><span class="tag">Jennifer Westさん一家（cal.com直予約）</span></div>
       <p class="catch">9歳の娘が買い物係、お父さんがゲーセン係で分担した家族</p>
       <figure class="tphoto"><img src="img/tour_jennifer2.jpg" alt="11/24 Jennifer Westさん一家のツアー写真"></figure>
@@ -218,7 +237,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
         <li>4時間の東京ツアー。好きな作品はジブリ・ポケモン・ニノ国・サンリオ、娘さんは猫とカワイイ好き・読書家・工作好き、<b>お母さんはカスタムキーボード作りに興味</b>。予約メモは「My daughter will be the shopper」。</li>
       </ul>
     </article>
-    <article class="seed">
+    <article class="seed cz-card">
       <div class="tags"><span class="when">11/25</span><span class="tag">メキシコ人カップル2名（Oshinobi Travel経由・貸切）</span></div>
       <p class="catch">スペイン語が母語の20代カップルを、ゆっくり平易な英語で案内した回</p>
       <figure class="tphoto"><img src="img/tour_victor.jpg" alt="11/25 Victor Gonzalezさんカップルのツアー写真"></figure>
@@ -227,7 +246,7 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
         <li>手配書に「英語は通じるがネイティブではない→ゆっくり平易な英語で」と特記のある案件。代表者はVictor Gonzalez様、ガイド料66,000円（税込）。</li>
       </ul>
     </article>
-  </div>
+  </div><button class="nav prev pc-only" data-cz="prev" aria-label="前へ"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="nav next pc-only" data-cz="next" aria-label="次へ"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
   
 </section>
 <section class="sec rev">
@@ -372,4 +391,5 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 
 </div>
 <script src="devbar.js"></script>
+<script src="carousel.js"></script>
 <script>document.addEventListener("click",function(e){var b=e.target.closest(".origbtn");if(!b)return;var o=b.nextElementSibling;if(!o)return;o.hidden=!o.hidden;b.textContent=o.hidden?"原文を表示":"原文を隠す";});</script><script>(function(){document.querySelectorAll(".rev .seed").forEach(function(c){var ps=[].filter.call(c.children,function(e){return e.tagName=="P"});if(!ps.length)return;var d=document.createElement("div");d.className="rvbody";c.insertBefore(d,ps[0]);ps.forEach(function(p){d.appendChild(p)});if(d.scrollHeight<=d.clientHeight+2)return;d.classList.add("clip");var b=document.createElement("button");b.type="button";b.className="rvmore";b.textContent="全文を読む";b.onclick=function(){var o=d.classList.toggle("open");d.classList.toggle("clip",!o);b.textContent=o?"閉じる":"全文を読む"};d.after(b)})})();</script></html>
